@@ -63,7 +63,7 @@ section.hero{padding-top:clamp(28px,5vw,64px)}
 .pair__text{display:grid;gap:12px;padding-bottom:8px}
 .pair__text p{color:var(--soft)}
 .ba{--p:50%;position:relative;aspect-ratio:640/592;border-radius:18px;overflow:hidden;background:var(--mint)}
-.ba--sill{aspect-ratio:506/405}
+.ba--sill{aspect-ratio:506/300}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ba__after{clip-path:inset(0 0 0 var(--p))}
 .ba::before{content:"";position:absolute;z-index:2;top:0;bottom:0;left:var(--p);width:8px;margin-left:-4px;background:var(--yellow);box-shadow:0 0 0 1px rgba(16,40,43,.25)}
